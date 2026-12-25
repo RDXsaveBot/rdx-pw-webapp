@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RDX PW Login</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+        button {
+            background: #16a36a;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 10px;
+            font-size: 17px;
+        }
+    </style>
+</head>
+<body>
+    <h2>RDX Telegram Bot</h2>
+    <p>Physics Wallah Account</p>
+    <p>PW की आधिकारिक वेबसाइट पर लॉगिन करो।</p>
+
+    <button onclick="openPW()">Open PW Login</button>
+
+    <script>
+        const tg = window.Telegram.WebApp;
+        tg.ready();
+        tg.expand();
+
+        function openPW() {
+            tg.openLink("https://www.pw.live/?redirectUrl=");
+        }
+    </script>
+</body>
+</html>
